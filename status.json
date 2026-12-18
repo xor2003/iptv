@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T09:59:24Z",
+  "generated_at": "2026-12-18T09:44:28Z",
   "source_entries": 1326,
-  "unique_urls_probed": 1229,
-  "working_urls": 546,
-  "published_channels": 545,
+  "unique_urls_probed": 1230,
+  "working_urls": 523,
+  "published_channels": 522,
   "published_by_language": {
     "sr": 56,
-    "ru": 301,
-    "en": 188
+    "ru": 276,
+    "en": 190
   },
   "sources": [
     {
