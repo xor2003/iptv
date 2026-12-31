@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-30T10:52:44Z",
-  "source_entries": 1244,
-  "unique_urls_probed": 1150,
-  "working_urls": 546,
-  "published_channels": 545,
+  "generated_at": "2026-12-31T11:07:04Z",
+  "source_entries": 1254,
+  "unique_urls_probed": 1160,
+  "working_urls": 525,
+  "published_channels": 524,
   "published_by_language": {
-    "sr": 57,
-    "ru": 297,
-    "en": 191
+    "sr": 60,
+    "ru": 272,
+    "en": 192
   },
   "sources": [
     {
@@ -19,13 +19,13 @@
     {
       "label": "iptv-org-russian",
       "url": "https://iptv-org.github.io/iptv/languages/rus.m3u",
-      "entries": 553,
+      "entries": 554,
       "error": ""
     },
     {
       "label": "iptv-org-english",
       "url": "https://iptv-org.github.io/iptv/languages/eng.m3u",
-      "entries": 304,
+      "entries": 313,
       "error": ""
     },
     {
